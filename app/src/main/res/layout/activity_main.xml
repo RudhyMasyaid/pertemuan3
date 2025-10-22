@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context="com.rudhy.pertemuan3.MainActivity">
+
+    <TextView
+        android:id="@+id/heading1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FORM PENDAFTARAN"
+        android:textSize="25sp"
+        android:textColor="#03A9F4"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Nama -->
+    <TextView
+        android:id="@+id/nama1"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="Nama Lengkap:" />
+    <EditText
+        android:id="@+id/nama"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/edittext"
+        android:hint="Masukkan Nama Lengkap"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Username -->
+    <TextView
+        android:id="@+id/username1"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="Username:" />
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/edittext"
+        android:hint="Masukkan Username"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/email1"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="Email:" />
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/edittext"
+        android:hint="Masukkan Email"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Umur -->
+    <TextView
+        android:id="@+id/umur1"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="Umur:" />
+    <EditText
+        android:id="@+id/umur"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/edittext"
+        android:hint="Masukkan Umur"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Jenis Kelamin -->
+    <TextView
+        android:id="@+id/jk"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="Jenis Kelamin:" />
+    <RadioGroup
+        android:id="@+id/radiogrup"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="12dp">
+
+        <RadioButton
+            android:id="@+id/rdb1"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Laki-laki" />
+
+        <RadioButton
+            android:id="@+id/rdb2"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:text="Perempuan" />
+    </RadioGroup>
+
+    <!-- Password -->
+    <TextView
+        android:id="@+id/pas1"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="Password:" />
+    <EditText
+        android:id="@+id/pas"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/edittext"
+        android:hint="Masukkan Password"
+        android:layout_marginBottom="12dp"
+        android:inputType="textPassword"/>
+
+    <!-- Konfirmasi Password -->
+    <TextView
+        android:id="@+id/konpas1"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:text="Konfirmasi Password:" />
+    <EditText
+        android:id="@+id/konpas"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/edittext"
+        android:hint="Konfirmasi Password"
+        android:layout_marginBottom="16dp"
+        android:inputType="textPassword"/>
+
+    <!-- Tombol Simpan -->
+    <Button
+        android:id="@+id/simpan"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Simpan"
+        android:backgroundTint="#03A9F4"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
